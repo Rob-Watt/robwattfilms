@@ -13,7 +13,7 @@
       <video:publication_date>2026-10-01</video:publication_date>
     </video:video>
   </url>
-  <url><loc>https://robwattfilms.com/aerial/</loc><lastmod>2026-10-01</lastmod></url>
+  <url><loc>https://robwattfilms.com/aerial/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://robwattfilms.com/films/</loc><lastmod>2026-10-01</lastmod></url>
   <url><loc>https://robwattfilms.com/forum/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://robwattfilms.com/forum/rules/</loc><lastmod>2026-10-15</lastmod></url>
@@ -24,6 +24,42 @@
   <url><loc>https://robwattfilms.com/journal/catalina-film-festival/</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://robwattfilms.com/journal/tanya-lapointe-and-denis-villeneuve-meet-jason-pelsey/</loc><lastmod>2026-10-13</lastmod></url>
   <url><loc>https://robwattfilms.com/journal/phedon-papamichael-getting-made-podcast/</loc><lastmod>2026-10-01</lastmod></url>
+  <url>
+    <loc>https://robwattfilms.com/aerial/boot-barn-merry-christmas/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://robwattfilms.com/images/stills/boot-barn-merry-christmas.jpg</video:thumbnail_loc>
+      <video:title>Boot Barn — Merry Christmas</video:title>
+      <video:description>Aerial cinematography for Boot Barn&#x27;s Merry Christmas spot: cowboys riding through the snow and a rancher coming home to his family for Christmas.</video:description>
+      <video:content_loc>https://robwattfilms.com/videos/BOOT_BARN_Merry_Christmas.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-02</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://robwattfilms.com/aerial/boot-barn-work-the-power-that-moves-us/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://robwattfilms.com/images/stills/boot-barn-work-the-power-that-moves-us.jpg</video:thumbnail_loc>
+      <video:title>Boot Barn Work — The Power That Moves Us</video:title>
+      <video:description>Aerial cinematography for Boot Barn Work&#x27;s The Power That Moves Us: a steam locomotive crossing snowy farmland, and the crew who keep it running.</video:description>
+      <video:content_loc>https://robwattfilms.com/videos/Boot_Barn_The_Power_That_Moves_Us.mp4</video:content_loc>
+      <video:duration>76</video:duration>
+      <video:publication_date>2026-12-02</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://robwattfilms.com/aerial/boot-barn-work-the-harvest-carried/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://robwattfilms.com/images/stills/boot-barn-work-the-harvest-carried.jpg</video:thumbnail_loc>
+      <video:title>Boot Barn Work — The Harvest Carried</video:title>
+      <video:description>Aerial cinematography for Boot Barn Work&#x27;s The Harvest Carried: fishermen, farmers, bakers and fishmongers working the land and the water.</video:description>
+      <video:content_loc>https://robwattfilms.com/videos/Boot_Barn_Work_The_Harvest_Carried.mp4</video:content_loc>
+      <video:duration>90</video:duration>
+      <video:publication_date>2026-12-02</video:publication_date>
+    </video:video>
+  </url>
   <url>
     <loc>https://robwattfilms.com/aerial/lmu-ignite-a-brighter-world/</loc>
     <lastmod>2026-10-03</lastmod>
