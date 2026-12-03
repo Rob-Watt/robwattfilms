@@ -380,7 +380,6 @@ main { padding: 8px var(--gutter) 64px; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
-  .grid { grid-template-columns: repeat(2, 1fr); }
   .about-layout { grid-template-columns: 1fr; }
 }
 
@@ -401,12 +400,9 @@ main { padding: 8px var(--gutter) 64px; }
   .nav.is-open { display: flex; }
   .nav ul { flex-direction: column; align-items: center; gap: 24px; font-size: 20px; }
 
-  .grid { grid-template-columns: 1fr; }
-
-  /* no hover on touch: show titles under the image instead */
-  .tile { aspect-ratio: auto; background: none; }
-  .tile img { aspect-ratio: 16 / 9; }
-  .tile .tile-title { position: static; opacity: 1; justify-content: flex-start; padding: 8px 0 4px; }
+  /* same three-across grid as desktop; titles are too small to fit on a phone tile */
+  .grid { gap: 4px; }
+  .tile .tile-title { display: none; }
   .tile:hover img { opacity: 1; }
 
   .post-list a { grid-template-columns: 1fr; gap: 4px; }
