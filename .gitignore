@@ -3,3 +3,6 @@
 *.tiff
 videos/Rob Watt Films Reel.mov
 images/stills/originals/
+
+# journal drafts stay local, never published
+drafts/
